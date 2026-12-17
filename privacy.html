@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy policy | Gym Replay</title><link rel="stylesheet" href="style.css"></head><body>
+<header><a class="logo" href="./">Gym Replay</a><nav><a href="./">Home</a><a href="privacy.html" aria-current="page">Privacy policy</a></nav></header>
+<main><article><div class="eyebrow">Gym Replay</div><h1>Privacy policy</h1>
+<p>Effective December 16, 2026</p>
+<h2>What Gym Replay does</h2><p>Gym Replay is a private home gym application. It processes local camera video and workout information from Liftosaur to replay sets and optionally archive clips. Only record people who have agreed to be filmed and to the chosen storage arrangements.</p>
+<h2>What stays on the computer</h2><p>The local computer stores camera recordings, replay clips, workout data, configuration, authorization credentials and upload receipts. The recorder normally removes inactive raw segments after seven days. Saved local clips and their metadata remain until the operator removes them.</p>
+<h2>Google Drive access</h2><p>When the operator connects Google Drive, Gym Replay uses rclone with the Google Drive <code>drive.file</code> permission to create and manage its archive folders and files. It uploads video clips after a saved workout. Folder and file names may include a profile name, workout date, exercise, set number, repetitions, weight, camera angle, time and clip identifier.</p>
+<p>The app reads file identifiers, paths and checksums to verify uploads, prevent duplicates and manage retention. Google authorization tokens are stored locally for unattended access. The app does not request access to the entire Drive.</p>
+<h2>Sharing and use</h2><p>The operator chooses the Google account. Access follows that account’s Drive sharing settings, including permissions inherited from parent folders. Gym Replay does not publish recordings on this website, sell personal data, use it for advertising or use Google data to train AI models.</p>
+<p>Gym Replay’s use of information received from Google APIs follows the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+<h2>Retention and control</h2><p>After 90 days from the workout, the running uploader moves tracked Drive clips to Trash if their path, identifier and checksum still match. Moved or changed files may remain. Google manages Trash separately. This cleanup leaves local originals intact.</p>
+<p>The operator can <a href="https://myaccount.google.com/connections">revoke Google access</a> to stop uploads and automatic cleanup. Revoking access does not delete existing files. Delete Drive copies in Google Drive and local copies on the recording computer.</p>
+<h2>This website and contact</h2><p>GitHub Pages hosts these public information pages. GitHub may log visitors’ IP addresses for security. See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>.</p>
+<p>For questions, contact the operator directly or <a href="https://github.com/JoshuaSmerdel/gym-replay-pages/issues">open a public issue</a>. Keep personal information, videos and credentials out of public issues.</p></article></main>
+<footer><span>Gym Replay</span><a href="privacy.html">Privacy policy</a></footer>
+</body></html>
